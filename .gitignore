@@ -1,0 +1,31 @@
+# Virtual environments
+myenv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# CatBoost auto-generated files
+catboost_info/
+
+# Trained ML models
+saved_models/
+*.pkl
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs & temp files
+*.log
+*.tmp
+
+# Environment variables
+.env
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
